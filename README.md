@@ -40,9 +40,6 @@ pip install -r requirements.txt
 3. 复制完整 Cookie 字符串
 4. 编辑项目根目录下的 `.env` 文件，替换 `BILIBILI_COOKIE` 的值
 
-> ⚠️ **安全提示**：Cookie 已从代码中移除，存储在 `.env` 文件中。
-> `.env` 已被 `.gitignore` 忽略，不会提交到 Git 仓库。
-
 ## 使用方法
 
 ```bash
@@ -65,10 +62,10 @@ python -m src.downloader --no-cookie
 python -m src.downloader --workers 16
 ```
 
-### 下载选项
+### 下载选项示例
 
 - `1.50` - 下载二次元歌单前 50 个
-- `2.all` - 下载精二收藏夹全部
+- `2.all` - 下载精选收藏夹全部
 - `3.22` - 自定义收藏夹前 22 个
 - `1` - 下载二次元歌单全部
 
